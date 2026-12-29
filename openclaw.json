@@ -1,0 +1,15 @@
+{
+  "client_id": "https://iwinston.github.io/openclaw-oauth-client/openclaw.json",
+  "client_name": "OpenClaw",
+  "redirect_uris": [
+    "http://127.0.0.1:18789/oauth/mcp/callback"
+  ],
+  "grant_types": [
+    "authorization_code",
+    "refresh_token"
+  ],
+  "response_types": [
+    "code"
+  ],
+  "token_endpoint_auth_method": "none"
+}
